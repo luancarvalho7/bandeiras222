@@ -9,12 +9,10 @@ const copies = [
   {
     source: resolve(projectRoot, "..", ".env"),
     target: resolve(projectRoot, ".env.local"),
-    required: false,
   },
   {
     source: resolve(projectRoot, "..", "bandeiras_front_tables", "matches_tables - Copia", "all.txt"),
     target: resolve(projectRoot, "lib", "default-raw-companies.json"),
-    required: true,
   },
 ];
 
@@ -23,7 +21,7 @@ for (const copy of copies) {
     await mkdir(dirname(copy.target), { recursive: true });
     await copyFile(copy.source, copy.target);
   } catch (error) {
-    if (!copy.required) {
+    if (error && typeof error === "object" && "code" in error && error.code === "ENOENT") {
       continue;
     }
 
