@@ -1,0 +1,554 @@
+[
+  {
+    "company_id": 138,
+    "company_name": "Bandeiras Centro Empresarial",
+    "summary": "O Bandeiras Centro Empresarial é um complexo multifuncional localizado em Votorantim (SP) que oferece uma infraestrutura completa para negócios, incluindo galpões logísticos, escritórios, salas comerciais, espaços de coworking e áreas de armazenamento, focando em facilitar a operação e o networking de empresas de diversos portes.",
+    "icp": "Empresas de logística, indústrias, pequenas e médias empresas e microempreendedores que buscam infraestrutura flexível e localização estratégica no interior de São Paulo."
+  },
+  {
+    "company_id": 142,
+    "company_name": "Novo Arquitetura",
+    "summary": "O \"Novo Arquitetura\" é um escritório brasileiro sediado em São Paulo, fundado em 2010, que se destaca pela criação de projetos residenciais, comerciais e institucionais focados em inovação e sustentabilidade.",
+    "icp": "Private individuals seeking sustainable residences, and commercial or institutional developers looking for modern, energy-efficient building designs."
+  },
+  {
+    "company_id": 144,
+    "company_name": "Homecell (Múltiplas entidades)",
+    "summary": "O nome \"Homecell\" refere-se a diversas empresas independentes ao redor do mundo, atuando principalmente no setor de telefonia (vendas e assistência técnica), embora também existam organizações com esse nome dedicadas à engenharia de telecomunicações no Reino Unido e ao setor imobiliário e de alojamento turístico em Portugal.",
+    "icp": "Consumidores locais que necessitam de reparos de dispositivos, turistas em busca de hospedagem ou empresas que contratam serviços de engenharia e consultoria técnica."
+  },
+  {
+    "company_id": 145,
+    "company_name": "Aconchego Casa e Decor",
+    "summary": "A Aconchego Casa e Decor é uma empresa brasileira fundada em 2010, especializada em móveis e artigos de decoração que unem design moderno, qualidade e sustentabilidade. Com sede em São Paulo, oferece um catálogo completo para diversos ambientes, além de serviços de consultoria em design de interiores para criar espaços funcionais e personalizados.",
+    "icp": "Indivíduos e famílias que buscam decorar ou mobiliar seus lares com foco em estética moderna, funcionalidade e produtos ecologicamente responsáveis."
+  },
+  {
+    "company_id": 149,
+    "company_name": "Carfriends Serviços Automotivos",
+    "summary": "A Carfriends Serviços Automotivos é uma oficina localizada em Votorantim (SP) que oferece soluções completas para veículos, incluindo manutenção mecânica e elétrica, reparos, instalação de acessórios, serviços de estética automotiva e comércio de peças novas e usadas.",
+    "icp": "Proprietários de veículos automotores particulares residentes em Votorantim e região que buscam serviços de manutenção mecânica, elétrica ou estética de confiança."
+  },
+  {
+    "company_id": 253,
+    "company_name": "Tegra",
+    "summary": "A Tegra é uma empresa brasileira que oferece soluções em inteligência artificial, visando simplificar processos complexos e melhorar a operação dos negócios. Com serviços que incluem consultoria, desenvolvimento de soluções personalizadas e capacitação, a empresa atende diversos setores, como indústria, varejo, saúde e financeiro. Utilizando tecnologias avançadas, a Tegra propõe aumentar a eficiência das empresas, reduzir custos e aprimorar a tomada de decisões, sempre com foco na inovação e colaboração.",
+    "icp": "Empresas de diversos tamanhos que buscam implementar soluções de inteligência artificial para otimizar seus processos."
+  },
+  {
+    "company_id": 255,
+    "company_name": "Tech4Con",
+    "summary": "A Tech4Con é uma empresa brasileira que oferece soluções tecnológicas para a construção civil, especializada na produção de macrofibras e microfibras sintéticas para concreto, visando aumentar a resistência e durabilidade das edificações. Com um forte compromisso com a qualidade, inovação e sustentabilidade, a empresa busca ser líder no setor ao fornecer produtos de alta performance e suporte técnico especializado.",
+    "icp": "Constructors and developers looking for innovative and durable construction materials."
+  },
+  {
+    "company_id": 257,
+    "company_name": "Rui Cadete",
+    "summary": "A Rui Cadete é um escritório de contabilidade fundado em 1991, com sede em Natal/RN e filiais em João Pessoa/PB e São Paulo/SP, que se destaca por oferecer serviços contábeis consultivos e personalizados, atuando como parceira estratégica dos negócios de seus clientes e focando em tradição, inovação e excelência no atendimento.",
+    "icp": "The ideal customer profile consists of businesses of all sizes seeking personalized and strategic accounting solutions."
+  },
+  {
+    "company_id": 257,
+    "company_name": "Rui Cadete",
+    "summary": "A Rui Cadete é um escritório de contabilidade fundado em 1991, com sede em Natal/RN e filiais em João Pessoa/PB e São Paulo/SP, que se destaca por oferecer serviços contábeis consultivos e personalizados, atuando como parceira estratégica dos negócios de seus clientes e focando em tradição, inovação e excelência no atendimento.",
+    "icp": "The ideal customer profile consists of businesses of all sizes seeking personalized and strategic accounting solutions."
+  },
+  {
+    "company_id": 260,
+    "company_name": "Mkar Centro Automotivo LTDA",
+    "summary": "Mkar Centro Automotivo é uma rede de microempresas no Brasil que oferece serviços de manutenção e reparação mecânica de veículos, além da venda de peças e acessórios novos e usados. As unidades estão localizadas em Goiânia (GO), Votorantim (SP), Belo Horizonte (MG) e Campo Largo (PR), cada uma com características e atividades específicas, mas todas voltadas para atender as necessidades automotivas de seus clientes.",
+    "icp": "Motoristas de veículos automotores que buscam serviços confiáveis e peças de qualidade."
+  },
+  {
+    "company_id": 262,
+    "company_name": "Workez AI",
+    "summary": "A Workez AI é uma empresa especializada em soluções de inteligência artificial, focando na automação de processos e otimização da eficiência para facilitar tarefas de clientes e parceiros. Com mais de 40 soluções desenvolvidas, a empresa visa construir parcerias duradouras, promovendo o slogan \"Trabalhe de forma mais inteligente, não mais difícil\", e já gerou mais de $350.000 em receita com novos produtos de IA, refletindo seu compromisso com inovações financeiras e adaptação às necessidades dos clientes.",
+    "icp": "Businesses seeking to enhance efficiency through innovative AI solutions."
+  },
+  {
+    "company_id": 262,
+    "company_name": "Workez AI",
+    "summary": "A Workez AI é uma empresa especializada em soluções de inteligência artificial, focando na automação de processos e otimização da eficiência para facilitar tarefas de clientes e parceiros. Com mais de 40 soluções desenvolvidas, a empresa visa construir parcerias duradouras, promovendo o slogan \"Trabalhe de forma mais inteligente, não mais difícil\", e já gerou mais de $350.000 em receita com novos produtos de IA, refletindo seu compromisso com inovações financeiras e adaptação às necessidades dos clientes.",
+    "icp": "Businesses seeking to enhance efficiency through innovative AI solutions."
+  },
+  {
+    "company_id": 265,
+    "company_name": "Lionsoft Inc.",
+    "summary": "A Lionsoft Inc. é uma empresa brasileira com mais de 16 anos de experiência que desenvolve soluções tecnológicas personalizadas, focando em Fintechs, Healthtechs, Indústria e Varejo, além de oferecer suporte a startups. Com uma equipe altamente qualificada, a empresa integra tecnologias modernas, como big data e inteligência artificial, em suas soluções, promovendo a inovação e a excelência operacional.",
+    "icp": "Empresas que precisam de soluções tecnológicas personalizadas em setores como finanças, saúde, indústria e varejo."
+  },
+  {
+    "company_id": 265,
+    "company_name": "Lionsoft Inc.",
+    "summary": "A Lionsoft Inc. é uma empresa brasileira com mais de 16 anos de experiência que desenvolve soluções tecnológicas personalizadas, focando em Fintechs, Healthtechs, Indústria e Varejo, além de oferecer suporte a startups. Com uma equipe altamente qualificada, a empresa integra tecnologias modernas, como big data e inteligência artificial, em suas soluções, promovendo a inovação e a excelência operacional.",
+    "icp": "Empresas que precisam de soluções tecnológicas personalizadas em setores como finanças, saúde, indústria e varejo."
+  },
+  {
+    "company_id": 266,
+    "company_name": "Humanitreinamento",
+    "summary": "A \"Humanitreinamento\" não foi localizada em pesquisas, mas empresas com nomes semelhantes, como Humanize Treinamentos, Humanity Treinamentos, Human Academy e Humaniversidade, atuam no Brasil focando no desenvolvimento humano, oferecendo cursos e capacitações que visam aprimorar o potencial individual e coletivo.",
+    "icp": "Individuals and professionals seeking personal and professional development through training programs."
+  },
+  {
+    "company_id": 272,
+    "company_name": "Patrik Dog",
+    "summary": "A **Patrik Dog** é uma lanchonete de Sorocaba, SP, especializada em cachorros-quentes, fundada em 18 de outubro de 2021, com boa reputação, avaliada em 4,5 no Google, embora tenha algumas reclamações em sites de atendimento ao cliente. A empresa também tem uma unidade chamada **Patrik Dog Campolim**, aberta em 2025, e está sempre disponível para atender seus clientes pelo telefone e redes sociais.",
+    "icp": "Famílias e jovens que buscam opções rápidas e saborosas para refeições."
+  },
+  {
+    "company_id": 275,
+    "company_name": "Monteiro de Castro e Tarpinian",
+    "summary": "O escritório de advocacia **Monteiro de Castro e Tarpinian**, fundado em 2006 em Sorocaba, SP, é especializado em serviços jurídicos nas áreas de direito tributário, aduaneiro, societário, propriedade industrial e contratual, focando tanto na consultoria quanto em litígios, com uma equipe experiente que apoia empresas em suas operações e questões complexas.",
+    "icp": "The ideal customer profile includes businesses seeking expert legal guidance in tax, corporate, and contractual matters."
+  },
+  {
+    "company_id": 277,
+    "company_name": "GC Gestão Contábil Empresarial",
+    "summary": "A **GC Gestão Contábil Empresarial** é uma empresa que oferece serviços variados para a gestão de negócios, incluindo contabilidade, terceirização financeira, consultoria tributária, fornecimento de mão de obra, controle de registro de ponto, gestão de recursos humanos e regularização de documentos, com planos a partir de R$ 120,00 e um período de teste gratuito de 30 dias.",
+    "icp": "Small to medium-sized enterprises seeking efficient management solutions."
+  },
+  {
+    "company_id": 288,
+    "company_name": "La Cantina dell'Italiano",
+    "summary": "A La Cantina dell'Italiano é um restaurante italiano em Sorocaba, São Paulo, que proporciona uma experiência gastronômica autêntica com pratos tradicionais preparados pelo chef Nicola Panaino, em um ambiente acolhedor que remete às cantinas italianas.",
+    "icp": "O cliente ideal é um amante da culinária italiana que valoriza qualidade e uma experiência gastronômica imersiva."
+  },
+  {
+    "company_id": 295,
+    "company_name": "VPO Comunicação",
+    "summary": "A VPO Comunicação é uma agência de comunicação e relações públicas fundada em 2012, que oferece soluções estratégicas e inovadoras, incluindo assessoria de imprensa, gerenciamento de crise, media training e comunicação estratégica, atendendo mais de 150 marcas no Brasil com foco na eficácia e resultados significativos.",
+    "icp": "Empresas que buscam soluções estratégicas de comunicação e relações públicas."
+  },
+  {
+    "company_id": 298,
+    "company_name": "Glow Makeup",
+    "summary": "A Glow Makeup é uma loja virtual no Mercado Livre que se especializa em produtos de maquiagem e cuidados com a pele, oferecendo uma ampla variedade de itens como batons, bases e acessórios de beleza, além de promoções e frete grátis. Com um bom atendimento ao cliente e diversas opções de pagamento, a loja destaca-se pela satisfação dos consumidores e um crescente número de seguidores.",
+    "icp": "Beauty enthusiasts looking for quality and variety in cosmetics and skincare."
+  },
+  {
+    "company_id": 305,
+    "company_name": "Aconchego Casa & Decor",
+    "summary": "A \"Aconchego Casa & Decor\" não foi encontrada, mas existem empresas semelhantes que oferecem produtos de decoração, como cortinas blackout e tapetes, além de propriedades para aluguel de temporada que utilizam o nome \"Aconchego\".",
+    "icp": "Homeowners and renters looking for decorative items and seasonal rentals."
+  },
+  {
+    "company_id": 307,
+    "company_name": "Aroma Votorantim",
+    "summary": "Não foram encontrados dados específicos sobre a empresa \"Aroma Votorantim\", e o site associado pode não estar ativo. Existem outras empresas no setor de aromas, como Aromatan Brands Private Limited, que cria fragrâncias na Índia, e Aroma Ingredients da BASF, que fornece ingredientes aromáticos para a indústria.",
+    "icp": "Empresas e consumidores interessados em produtos de aromas e fragrâncias."
+  },
+  {
+    "company_id": 314,
+    "company_name": "A Chic Boutique",
+    "summary": "A Chic Boutique é uma loja de moda online fundada por Keila Leite em 2018, que oferece roupas e acessórios femininos, incluindo moda plus size, com foco em amor próprio e acolhimento. Localizada em Votorantim, São Paulo, a boutique se destaca pelo consumo consciente, preços justos e parcerias com marcas renomadas. Além disso, disponibiliza diversas opções de pagamento e realiza envios para todo o Brasil.",
+    "icp": "Mulheres em busca de moda acessível e de qualidade que valorizam o autoestima e o acolhimento."
+  },
+  {
+    "company_id": 325,
+    "company_name": "Associação Comercial de Sorocaba",
+    "summary": "A Associação Comercial de Sorocaba (ACSO) é uma entidade sem fins lucrativos, fundada em 1922, que defende os interesses dos empresários da região, oferecendo serviços como assessorias, capacitações e networking, além de promover eventos para fortalecer o empreendedorismo local. Com colaboradores de diversos setores, a ACSO possui como missão representar e desenvolver o comércio regional, mantendo valores como ética e transparência, e é filiada a grandes federações do país.",
+    "icp": "Empresários locais de diversos setores da economia"
+  },
+  {
+    "company_id": 326,
+    "company_name": "Scuderia Bandeiras",
+    "summary": "A Scuderia Bandeiras é uma equipe profissional de automobilismo brasileira, fundada em 2024 por Átila Abreu e localizada em Votorantim, SP, que estreou na Stock Car Pro Series em 2025. Composta por pilotos renomados como Christian Fittipaldi, Rubens Barrichello e Nelsinho Piquet, a equipe se destaca no cenário automobilístico nacional pela sua infraestrutura moderna e compromisso com a excelência no esporte.",
+    "icp": "O cliente ideal da Scuderia Bandeiras são marcas que buscam visibilidade e associação com o esporte automobilístico."
+  },
+  {
+    "company_id": 330,
+    "company_name": "Instituto Camila Moraes Fisioterapia e Quiropraxia LTDA",
+    "summary": "O Instituto Camila Moraes Fisioterapia e Quiropraxia LTDA, localizado em Votorantim, SP, é uma microempresa fundada em 17 de julho de 2025, especializada em serviços de fisioterapia, com profissionais legalmente habilitados, atuando em reabilitação física. A empresa opera sob o regime do Simples Nacional e possui um capital social de R$ 30.000,00.",
+    "icp": "Indivíduos que necessitam de reabilitação física e cuidado fisioterapêutico."
+  },
+  {
+    "company_id": 331,
+    "company_name": "Carone & Ruiz",
+    "summary": "A Carone & Ruiz é uma corretora de seguros e serviços de saúde em Sorocaba, Brasil, que oferece planos de saúde e seguros personalizados para empresas, indivíduos e microempreendedores, destacando-se pelo atendimento humanizado e soluções sob medida, com mais de 10 anos de experiência e um compromisso com a satisfação dos clientes.",
+    "icp": "Empresas que buscam soluções de saúde personalizadas e atendimento humanizado."
+  },
+  {
+    "company_id": 340,
+    "company_name": "Ellit Lub Auto Center",
+    "summary": "A Ellit Lub Auto Center é uma empresa situada em Sorocaba, SP, que oferece uma variedade de serviços automotivos, incluindo venda de pneus, troca de óleo, alinhamento, balanceamento, diagnóstico de problemas e manutenção de sistemas de suspensão e freios, com foco na excelência e na satisfação dos clientes.",
+    "icp": "Proprietários de veículos leves e pesados em busca de serviços automotivos de qualidade."
+  },
+  {
+    "company_id": 341,
+    "company_name": "Noot Digital Solutions",
+    "summary": "A Noot Digital Solutions é uma empresa situada em Abu Dhabi, Emirados Árabes Unidos, que oferece uma ampla gama de serviços digitais e soluções criativas, focando em excelência, inovação e profissionalismo para ajudar empresas e indivíduos na transformação digital e no alcance de seus objetivos comerciais.",
+    "icp": "Empresas e indivíduos que buscam soluções digitais inovadoras para potencializar seus negócios."
+  },
+  {
+    "company_id": 342,
+    "company_name": "Funmark Digital",
+    "summary": "A Funmark Digital é uma consultoria de crescimento que integra marketing, vendas e operações através do método E2MR. Focada em empresas que buscam escalar de forma estruturada, a companhia utiliza gestão de tráfego, CRM e processos baseados em dados para transformar o marketing em uma ferramenta de receita previsível e sustentável.",
+    "icp": "Companies that already have revenue but lack structured commercial processes and need to scale predictably through integrated marketing and sales operations."
+  },
+  {
+    "company_id": 343,
+    "company_name": "Real Prime Energia Solar",
+    "summary": "A Real Prime Energia Solar, sediada em Sorocaba e Votorantim, é uma empresa especializada em soluções fotovoltaicas residenciais e comerciais, oferecendo desde o projeto até a manutenção de sistemas. Com foco em economia de até 90% na conta de luz e sustentabilidade, a companhia destaca-se por processos facilitados, incluindo financiamento em até 84 vezes sem entrada, monitoramento via aplicativo e garantia de 25 anos.",
+    "icp": "Proprietários de imóveis residenciais, estabelecimentos comerciais e condomínios interessados em reduzir custos com eletricidade e adotar fontes de energia sustentáveis."
+  },
+  {
+    "company_id": 344,
+    "company_name": "Construcont",
+    "summary": "A Construcont é uma empresa de contabilidade consultiva e inteligência empresarial que utiliza tecnologia preditiva para transformar dados contábeis em gestão estratégica. Focada em otimizar a rentabilidade e a carga tributária de empresas de comércio e serviços, ela atua como um braço direito do empresário, oferecendo diagnósticos ágeis, recuperação de impostos e monitoramento financeiro constante.",
+    "icp": "Business owners in the retail, distribution, and service sectors with monthly revenues exceeding R$ 15,000."
+  },
+  {
+    "company_id": 344,
+    "company_name": "Construcont",
+    "summary": "A Construcont é uma empresa de contabilidade consultiva e inteligência empresarial que utiliza tecnologia preditiva para transformar dados contábeis em gestão estratégica. Focada em otimizar a rentabilidade e a carga tributária de empresas de comércio e serviços, ela atua como um braço direito do empresário, oferecendo diagnósticos ágeis, recuperação de impostos e monitoramento financeiro constante.",
+    "icp": "Business owners in the retail, distribution, and service sectors with monthly revenues exceeding R$ 15,000."
+  },
+  {
+    "company_id": 345,
+    "company_name": "Accor",
+    "summary": "A Accor é uma multinacional francesa líder no setor de hospitalidade, que opera uma vasta rede global de hotéis e resorts que abrangem desde o segmento econômico até o de luxo, gerenciando marcas renomadas e oferecendo uma plataforma integrada para reservas e fidelidade através do programa ALL.",
+    "icp": "Viajantes globais de diversos perfis, variando desde turistas de lazer e viajantes de luxo até clientes de hotéis econômicos corporativos."
+  },
+  {
+    "company_id": 346,
+    "company_name": "WEKE",
+    "summary": "A WEKE é uma consultoria estratégica especializada em e-commerce e marketplaces, focada em alavancar resultados através de planejamento, estruturação operacional e integração tecnológica. Com foco em performance e parceria oficial com o Mercado Livre, a empresa atua como um braço operacional para lojistas que buscam profissionalizar sua operação, superar gargalos logísticos e escalar vendas no ambiente digital.",
+    "icp": "Lojistas em transição para o digital ou vendedores de e-commerce que precisam de profissionalização e escala em grandes marketplaces."
+  },
+  {
+    "company_id": 346,
+    "company_name": "WEKE",
+    "summary": "A WEKE é uma consultoria estratégica especializada em e-commerce e marketplaces, focada em alavancar resultados através de planejamento, estruturação operacional e integração tecnológica. Com foco em performance e parceria oficial com o Mercado Livre, a empresa atua como um braço operacional para lojistas que buscam profissionalizar sua operação, superar gargalos logísticos e escalar vendas no ambiente digital.",
+    "icp": "Lojistas em transição para o digital ou vendedores de e-commerce que precisam de profissionalização e escala em grandes marketplaces."
+  },
+  {
+    "company_id": 368,
+    "company_name": "QSEP Consultoria e Educação em Saúde",
+    "summary": "A QSEP é uma consultoria especializada na transformação de instituições de saúde, integrando gestão da qualidade, segurança do paciente e humanização do atendimento. Por meio de uma metodologia personalizada que vai do diagnóstico à sustentação cultural, a empresa auxilia hospitais e clínicas a alcançarem excelência operacional, conformidade regulatória e melhores resultados na jornada do paciente.",
+    "icp": "Instituições de saúde como clínicas, hospitais e centros de especialidades que buscam eficiência operacional e acreditação."
+  },
+  {
+    "company_id": 368,
+    "company_name": "QSEP Consultoria e Educação em Saúde",
+    "summary": "A QSEP é uma consultoria especializada na transformação de instituições de saúde, integrando gestão da qualidade, segurança do paciente e humanização do atendimento. Por meio de uma metodologia personalizada que vai do diagnóstico à sustentação cultural, a empresa auxilia hospitais e clínicas a alcançarem excelência operacional, conformidade regulatória e melhores resultados na jornada do paciente.",
+    "icp": "Instituições de saúde como clínicas, hospitais e centros de especialidades que buscam eficiência operacional e acreditação."
+  },
+  {
+    "company_id": 368,
+    "company_name": "QSEP Consultoria e Educação em Saúde",
+    "summary": "A QSEP é uma consultoria especializada na transformação de instituições de saúde, integrando gestão da qualidade, segurança do paciente e humanização do atendimento. Por meio de uma metodologia personalizada que vai do diagnóstico à sustentação cultural, a empresa auxilia hospitais e clínicas a alcançarem excelência operacional, conformidade regulatória e melhores resultados na jornada do paciente.",
+    "icp": "Instituições de saúde como clínicas, hospitais e centros de especialidades que buscam eficiência operacional e acreditação."
+  },
+  {
+    "company_id": 372,
+    "company_name": "LMattos Brindes Personalizados",
+    "summary": "A LMattos Brindes é uma empresa especializada em marketing promocional que atua no modelo B2B, oferecendo consultoria e soluções completas em brindes personalizados. Com sede em São Paulo e atendimento nacional, a marca auxilia departamentos de RH e marketing a fortalecerem sua presença de marca por meio de um catálogo diversificado, que inclui desde itens de tecnologia e escritório até opções sustentáveis, garantindo personalização de alta qualidade e logística eficiente.",
+    "icp": "Departamentos de RH e Marketing de empresas de diversos setores, como bancos, escolas e laboratórios, que buscam fortalecer a cultura organizacional ou campanhas promocionais."
+  },
+  {
+    "company_id": 372,
+    "company_name": "LMattos Brindes Personalizados",
+    "summary": "A LMattos Brindes é uma empresa especializada em marketing promocional que atua no modelo B2B, oferecendo consultoria e soluções completas em brindes personalizados. Com sede em São Paulo e atendimento nacional, a marca auxilia departamentos de RH e marketing a fortalecerem sua presença de marca por meio de um catálogo diversificado, que inclui desde itens de tecnologia e escritório até opções sustentáveis, garantindo personalização de alta qualidade e logística eficiente.",
+    "icp": "Departamentos de RH e Marketing de empresas de diversos setores, como bancos, escolas e laboratórios, que buscam fortalecer a cultura organizacional ou campanhas promocionais."
+  },
+  {
+    "company_id": 372,
+    "company_name": "LMattos Brindes Personalizados",
+    "summary": "A LMattos Brindes é uma empresa especializada em marketing promocional que atua no modelo B2B, oferecendo consultoria e soluções completas em brindes personalizados. Com sede em São Paulo e atendimento nacional, a marca auxilia departamentos de RH e marketing a fortalecerem sua presença de marca por meio de um catálogo diversificado, que inclui desde itens de tecnologia e escritório até opções sustentáveis, garantindo personalização de alta qualidade e logística eficiente.",
+    "icp": "Departamentos de RH e Marketing de empresas de diversos setores, como bancos, escolas e laboratórios, que buscam fortalecer a cultura organizacional ou campanhas promocionais."
+  },
+  {
+    "company_id": 372,
+    "company_name": "LMattos Brindes Personalizados",
+    "summary": "A LMattos Brindes é uma empresa especializada em marketing promocional que atua no modelo B2B, oferecendo consultoria e soluções completas em brindes personalizados. Com sede em São Paulo e atendimento nacional, a marca auxilia departamentos de RH e marketing a fortalecerem sua presença de marca por meio de um catálogo diversificado, que inclui desde itens de tecnologia e escritório até opções sustentáveis, garantindo personalização de alta qualidade e logística eficiente.",
+    "icp": "Departamentos de RH e Marketing de empresas de diversos setores, como bancos, escolas e laboratórios, que buscam fortalecer a cultura organizacional ou campanhas promocionais."
+  },
+  {
+    "company_id": 372,
+    "company_name": "LMattos Brindes Personalizados",
+    "summary": "A LMattos Brindes é uma empresa especializada em marketing promocional que atua no modelo B2B, oferecendo consultoria e soluções completas em brindes personalizados. Com sede em São Paulo e atendimento nacional, a marca auxilia departamentos de RH e marketing a fortalecerem sua presença de marca por meio de um catálogo diversificado, que inclui desde itens de tecnologia e escritório até opções sustentáveis, garantindo personalização de alta qualidade e logística eficiente.",
+    "icp": "Departamentos de RH e Marketing de empresas de diversos setores, como bancos, escolas e laboratórios, que buscam fortalecer a cultura organizacional ou campanhas promocionais."
+  },
+  {
+    "company_id": 373,
+    "company_name": "Spencer Leite Advogados",
+    "summary": "O Spencer Leite Advogados é um escritório especializado em consultoria e assessoria jurídica que oferece soluções estratégicas em diversas áreas, como Direito Civil, Trabalhista e de Família, priorizando um atendimento personalizado e a excelência técnica na defesa dos interesses de seus clientes.",
+    "icp": "Pessoas físicas e empresas que necessitam de assessoria jurídica especializada e atendimento personalizado em direito civil, do consumidor, trabalhista, de família ou imobiliário."
+  },
+  {
+    "company_id": 385,
+    "company_name": "GPACI - Grupo de Pesquisa e Assistência ao Câncer Infantil",
+    "summary": "O GPACI é uma organização filantrópica sediada em Sorocaba que, desde 1983, dedica-se ao tratamento especializado, assistência social e pesquisa no combate ao câncer infantojuvenil (0 a 18 anos). A instituição oferece suporte integral aos pacientes e suas famílias, mantendo-se por meio de doações, parcerias e convênios com o SUS.",
+    "icp": "Individual donors, corporate sponsors, and strategic partners committed to social responsibility and healthcare philanthropy."
+  },
+  {
+    "company_id": 387,
+    "company_name": "Faísca Criativa",
+    "summary": "A Faísca Criativa é um estúdio de design estratégico especializado em branding e identidades visuais autênticas. O foco da empresa é transformar a essência de negócios e profissionais liberais em soluções visuais memoráveis, utilizando o design como uma ferramenta para fortalecer o posicionamento e a personalidade de marcas no mercado.",
+    "icp": "Empreendedores, pequenas e médias empresas e profissionais liberais que buscam posicionamento de marca autêntico e profissional."
+  },
+  {
+    "company_id": 387,
+    "company_name": "Faísca Criativa",
+    "summary": "A Faísca Criativa é um estúdio de design estratégico especializado em branding e identidades visuais autênticas. O foco da empresa é transformar a essência de negócios e profissionais liberais em soluções visuais memoráveis, utilizando o design como uma ferramenta para fortalecer o posicionamento e a personalidade de marcas no mercado.",
+    "icp": "Empreendedores, pequenas e médias empresas e profissionais liberais que buscam posicionamento de marca autêntico e profissional."
+  },
+  {
+    "company_id": 388,
+    "company_name": "Engecomp Manutenção Industrial",
+    "summary": "A Engecomp Manutenção Industrial é uma empresa com mais de 15 anos de mercado especializada na terceirização de mão de obra técnica e gestão de serviços de manutenção predial e industrial. Com atuação B2B e foco em garantir a continuidade operacional, a organização oferece soluções completas em engenharia, limpeza e manutenção (elétrica, mecânica e climatização), atendendo diversos setores industriais com alta conformidade técnica, certificação ISO 9001 e suporte logístico especializado.",
+    "icp": "Large industrial companies in the automotive, chemical, pharmaceutical, food and beverage, and steel sectors requiring outsourced, high-compliance maintenance services."
+  },
+  {
+    "company_id": 388,
+    "company_name": "Engecomp Manutenção Industrial",
+    "summary": "A Engecomp Manutenção Industrial é uma empresa com mais de 15 anos de mercado especializada na terceirização de mão de obra técnica e gestão de serviços de manutenção predial e industrial. Com atuação B2B e foco em garantir a continuidade operacional, a organização oferece soluções completas em engenharia, limpeza e manutenção (elétrica, mecânica e climatização), atendendo diversos setores industriais com alta conformidade técnica, certificação ISO 9001 e suporte logístico especializado.",
+    "icp": "Large industrial companies in the automotive, chemical, pharmaceutical, food and beverage, and steel sectors requiring outsourced, high-compliance maintenance services."
+  },
+  {
+    "company_id": 389,
+    "company_name": "MMWEB Agência Digital",
+    "summary": "A MMWEB é uma agência digital sediada em Sorocaba/Votorantim, especializada em marketing de performance local para profissionais e empresas de serviços. Com liderança de Marcelo Maffezoli desde 2005, a agência foca em gerar resultados reais — como contatos e visitas — por meio de gestão de Google Ads, otimização do Google Meu Negócio, sites com foco em SEO e soluções de IA, priorizando transparência e uma abordagem técnica sem foco em redes sociais ou e-commerce.",
+    "icp": "Local service providers, liberal professionals (doctors, lawyers, dentists, accountants), and small business owners in the Sorocaba area seeking performance-driven digital growth."
+  },
+  {
+    "company_id": 390,
+    "company_name": "Centro Estadual de Educação Tecnológica Paula Souza",
+    "summary": "O Centro Paula Souza (CPS) é uma autarquia do governo paulista responsável pela gestão das Etecs e Fatecs em todo o estado de São Paulo, oferecendo educação profissional técnica e superior tecnológica com foco no desenvolvimento socioeconômico e no mercado de trabalho.",
+    "icp": "Students seeking technical secondary education or higher technological degrees in the state of São Paulo."
+  },
+  {
+    "company_id": 391,
+    "company_name": "Rhema Data",
+    "summary": "A Rhema Data é uma consultoria especializada em inteligência de dados que auxilia empresas de diversos setores a organizar suas informações, automatizar processos e implementar soluções de IA e BI. Seu foco é transformar o \"caos de dados\" em eficiência operacional e decisões estratégicas, promovendo uma cultura corporativa verdadeiramente orientada a dados.",
+    "icp": "Empresas de médio a grande porte nos setores de saúde, manufatura, varejo, logística e contact centers que precisam organizar seus dados e implementar automação para reduzir custos."
+  },
+  {
+    "company_id": 395,
+    "company_name": "Grupo Silva",
+    "summary": "O \"Grupo Silva\" é uma denominação genérica que não corresponde a uma única entidade nacionalmente reconhecida. Devido à falta de informações específicas sobre seu setor ou localização, o termo refere-se a diversas empresas independentes de pequeno ou médio porte distribuídas pelo Brasil.",
+    "icp": "Não identificado devido à natureza genérica do nome e falta de dados contextuais."
+  },
+  {
+    "company_id": 395,
+    "company_name": "Grupo Silva",
+    "summary": "O \"Grupo Silva\" é uma denominação genérica que não corresponde a uma única entidade nacionalmente reconhecida. Devido à falta de informações específicas sobre seu setor ou localização, o termo refere-se a diversas empresas independentes de pequeno ou médio porte distribuídas pelo Brasil.",
+    "icp": "Não identificado devido à natureza genérica do nome e falta de dados contextuais."
+  },
+  {
+    "company_id": 395,
+    "company_name": "Grupo Silva",
+    "summary": "O \"Grupo Silva\" é uma denominação genérica que não corresponde a uma única entidade nacionalmente reconhecida. Devido à falta de informações específicas sobre seu setor ou localização, o termo refere-se a diversas empresas independentes de pequeno ou médio porte distribuídas pelo Brasil.",
+    "icp": "Não identificado devido à natureza genérica do nome e falta de dados contextuais."
+  },
+  {
+    "company_id": 395,
+    "company_name": "Grupo Silva",
+    "summary": "O \"Grupo Silva\" é uma denominação genérica que não corresponde a uma única entidade nacionalmente reconhecida. Devido à falta de informações específicas sobre seu setor ou localização, o termo refere-se a diversas empresas independentes de pequeno ou médio porte distribuídas pelo Brasil.",
+    "icp": "Não identificado devido à natureza genérica do nome e falta de dados contextuais."
+  },
+  {
+    "company_id": 396,
+    "company_name": "Amhemed",
+    "summary": "Não há informações disponíveis sobre a \"Amhemed\", pois não foram encontrados registros públicos, dados corporativos ou presença digital que comprovem a existência de uma empresa com esse nome.",
+    "icp": null
+  },
+  {
+    "company_id": 398,
+    "company_name": "Lunare Animation",
+    "summary": "A Lunare Animation é um estúdio brasileiro especializado em soluções visuais criativas, oferecendo serviços de animação 2D, 3D e motion graphics focados em gerar impacto para marcas, publicidade e entretenimento.",
+    "icp": "Agências de publicidade e empresas corporativas que necessitam de soluções visuais customizadas e conteúdo animado de alta qualidade."
+  },
+  {
+    "company_id": 398,
+    "company_name": "Lunare Animation",
+    "summary": "A Lunare Animation é um estúdio brasileiro especializado em soluções visuais criativas, oferecendo serviços de animação 2D, 3D e motion graphics focados em gerar impacto para marcas, publicidade e entretenimento.",
+    "icp": "Agências de publicidade e empresas corporativas que necessitam de soluções visuais customizadas e conteúdo animado de alta qualidade."
+  },
+  {
+    "company_id": 399,
+    "company_name": "Deborah Rosa Yoga",
+    "summary": "Deborah Rosa Yoga é uma marca pessoal focada em bem-estar que utiliza o Instagram para compartilhar conteúdos de Yoga e meditação. A empresa atua como uma vitrine digital para atrair alunos e promover serviços especializados, como aulas, cursos e mentorias, fortalecendo a autoridade da instrutora no segmento de desenvolvimento pessoal.",
+    "icp": "Individuals interested in personal development, mental health, and physical well-being who seek professional guidance in Yoga and meditation practice."
+  },
+  {
+    "company_id": 400,
+    "company_name": null,
+    "summary": "Não foi possível identificar nenhuma empresa, pois o termo \"Não informado\" é apenas um marcador de ausência de dados e não há registros públicos vinculados ao nome \"Taís Vieira\" como entidade comercial.",
+    "icp": null
+  },
+  {
+    "company_id": 401,
+    "company_name": "Upper (Uppertools)",
+    "summary": "A Upper (Uppertools) é uma consultoria de tecnologia com quase 20 anos de mercado, especialista na implementação e suporte do SAP Business One. Com foco em indústrias em crescimento, a empresa promove a transformação digital ao centralizar a gestão corporativa em um ERP robusto, oferecendo soluções customizadas, expertise fiscal brasileira e um ecossistema completo de treinamentos e desenvolvimento de add-ons.",
+    "icp": "Growing companies in the industrial sector seeking to professionalize and centralize their management processes."
+  },
+  {
+    "company_id": 402,
+    "company_name": "SR Truck Estacionamentos",
+    "summary": "A SR Truck Estacionamentos é um amplo centro de apoio logístico para veículos pesados em Itapevi/SP, oferecendo infraestrutura completa de segurança 24h, serviços de conveniência e conforto para transportadoras e motoristas, estrategicamente localizada a poucos minutos da Rodovia Castelo Branco.",
+    "icp": "Transportadoras e motoristas autônomos de veículos pesados que necessitam de estacionamento seguro e suporte logístico próximo a grandes rodovias."
+  },
+  {
+    "company_id": 403,
+    "company_name": "R3 Sistemas",
+    "summary": "A R3 Sistemas é uma empresa brasileira especializada em tecnologia logística, focada em otimizar armazéns e centros de distribuição através do seu software principal, o Harpia WMS. Com vasta experiência de mercado, a companhia oferece soluções integradas para automação de processos, desde o recebimento até a expedição de mercadorias, visando aumentar a eficiência operacional de grandes operações logísticas em todo o país.",
+    "icp": "Grandes centros de distribuição, operadores logísticos (3PL) e distribuidores que necessitam de automação escalável para processos de armazenagem."
+  },
+  {
+    "company_id": 404,
+    "company_name": "Grupo Cannal",
+    "summary": "O Grupo Cannal é uma plataforma de saúde digital especializada em cannabis medicinal, que oferece telemedicina, consultoria regulatória e produtos de bem-estar (médicos, cosméticos e esportivos). Fundada por Andressa Serto, a empresa combina tecnologia e um forte viés educacional para democratizar o acesso a tratamentos seguros, promovendo a desmistificação da planta com foco em inclusão social e qualidade de vida.",
+    "icp": "Pacientes com patologias crônicas que buscam tratamentos alternativos, médicos prescritores interessados em terapias com cannabis e consumidores de produtos naturais de bem-estar."
+  },
+  {
+    "company_id": 406,
+    "company_name": "CIPS",
+    "summary": "A \"CIPS\" não se refere a uma única empresa global, mas a uma sigla genérica utilizada por diversas organizações, consultorias de TI e entidades de serviços. Devido à sua natureza ambígua, o termo não permite uma identificação precisa sem informações adicionais sobre o setor de atuação ou localização específica.",
+    "icp": "Unknown due to insufficient information."
+  },
+  {
+    "company_id": 407,
+    "company_name": "Inspira Projetos",
+    "summary": "\"Inspira Projetos\" é uma nomenclatura genérica utilizada por diversas empresas brasileiras nos setores de arquitetura, design de interiores, engenharia e consultoria educacional. Como não há uma entidade única consolidada com esse nome, é necessário especificar a cidade ou o segmento de atuação para identificar a empresa correta.",
+    "icp": "Clientes de serviços de arquitetura, design, engenharia ou consultoria educacional localizados no Brasil."
+  },
+  {
+    "company_id": 407,
+    "company_name": "Inspira Projetos",
+    "summary": "\"Inspira Projetos\" é uma nomenclatura genérica utilizada por diversas empresas brasileiras nos setores de arquitetura, design de interiores, engenharia e consultoria educacional. Como não há uma entidade única consolidada com esse nome, é necessário especificar a cidade ou o segmento de atuação para identificar a empresa correta.",
+    "icp": "Clientes de serviços de arquitetura, design, engenharia ou consultoria educacional localizados no Brasil."
+  },
+  {
+    "company_id": 408,
+    "company_name": "Júlio Casas Imóveis",
+    "summary": "A Júlio Casas Imóveis é uma imobiliária especializada em consultoria e intermediação de negócios imobiliários nas regiões de Sorocaba, Itapetininga e Araçoiaba da Serra. Com foco em vendas, locações e administração de carteiras, a empresa atua com um portfólio diversificado que inclui imóveis residenciais, comerciais, terrenos e loteamentos.",
+    "icp": "Indivíduos e empresas que buscam comprar, vender ou alugar imóveis residenciais e comerciais nas regiões de Sorocaba, Itapetininga e Araçoiaba da Serra."
+  },
+  {
+    "company_id": 409,
+    "company_name": "LIDE - Grupo de Líderes Empresariais",
+    "summary": "O LIDE é uma organização privada que conecta CEOs e grandes lideranças empresariais do Brasil e do mundo, atuando como um ecossistema exclusivo de networking de alto nível, influência política e articulação de negócios para promover um ambiente econômico mais favorável e competitivo.",
+    "icp": "CEOs, presidentes e líderes de grandes corporações multinacionais ou nacionais de grande porte que buscam networking de alto nível e influência institucional."
+  },
+  {
+    "company_id": 410,
+    "company_name": "ANA Licitações",
+    "summary": "A ANA Licitações é uma consultoria especializada em oferecer suporte completo a empresas que desejam vender para o setor público, auxiliando desde o monitoramento de editais e análise documental até a participação direta em processos licitatórios. Por tratar-se de um nome comum no mercado brasileiro, recomenda-se confirmar o CNPJ da unidade específica para garantir a veracidade de seus dados cadastrais.",
+    "icp": "Pequenas e médias empresas que desejam ingressar ou aumentar suas vendas através do setor público brasileiro."
+  },
+  {
+    "company_id": 411,
+    "company_name": "M7 Assessoria e Consultoria em Licitações",
+    "summary": "A M7 Assessoria e Consultoria em Licitações é uma empresa especializada em apoiar negócios na venda para o setor público, oferecendo suporte estratégico em todas as etapas de licitações, desde o monitoramento de editais e preparação de propostas até a gestão de contratos e recursos, visando aumentar as chances de sucesso e reduzir riscos burocráticos para seus clientes.",
+    "icp": "Empresas privadas e empreendedores de diversos setores que desejam iniciar ou otimizar o fornecimento de bens e serviços para o setor público."
+  },
+  {
+    "company_id": 412,
+    "company_name": "Ecolife Química Brasil",
+    "summary": "A Ecolife Química Brasil é uma empresa sediada em Votorantim/SP especializada em soluções químicas profissionais para diversos setores B2B, destacando-se pelo atendimento consultivo e pelo uso de química verde. Com laboratório próprio de P&D, a companhia foca em alta performance, redução de custos e sustentabilidade, garantindo conformidade técnica e otimização operacional para seus clientes.",
+    "icp": "Indústrias de alimentos, cozinhas industriais, lavanderias profissionais e empresas que buscam otimização de custos e sustentabilidade nos processos de higiene."
+  },
+  {
+    "company_id": null,
+    "company_name": "Maktub",
+    "summary": "A Maktub é uma consultoria de assessoria de imprensa estratégica e gestão de reputação digital, com foco em posicionamento no LinkedIn, autoridade B2B, relações públicas e mídia espontânea. Atua ajudando empresas e lideranças a ganharem visibilidade, credibilidade e influência no mercado.",
+    "icp": "Médias e grandes empresas, executivos C-level e entidades públicas que precisam fortalecer autoridade, reputação e presença institucional."
+  },
+  {
+    "company_id": null,
+    "company_name": "A7 Assessoria e Consultoria em Licitações",
+    "summary": "A A7 Assessoria e Consultoria em Licitações é uma empresa especializada em apoiar negócios na participação em licitações públicas e pregões eletrônicos, reduzindo erros burocráticos, risco de desclassificação e insegurança no processo de venda para o governo.",
+    "icp": "PMEs e corporações que desejam vender para o setor público, ganhar licitações e expandir receita no mercado B2G."
+  },
+  {
+    "company_id": null,
+    "company_name": "Dini Advogados",
+    "summary": "A Dini Advogados atua com advocacia consultiva preventiva, mitigação de riscos legais, contratos, passivos trabalhistas, blindagem patrimonial e resolução de conflitos para empresas e famílias empresárias.",
+    "icp": "Empresários e famílias empresárias de Sorocaba e região que precisam de segurança jurídica, proteção patrimonial e prevenção de riscos legais."
+  },
+  {
+    "company_id": null,
+    "company_name": "ETIS",
+    "summary": "A ETIS é uma empresa focada em educação socioambiental, sustentabilidade, economia circular e transformação ESG corporativa, ajudando organizações a desenvolver cultura ambiental, reduzir risco reputacional e avançar em compliance ambiental.",
+    "icp": "Grandes empresas industriais, químicas e farmacêuticas com pressão ESG, necessidade de adequação ambiental e fortalecimento de práticas sustentáveis."
+  },
+  {
+    "company_id": null,
+    "company_name": "T4E Group",
+    "summary": "A T4E Group desenvolve software sob medida, integra sistemas e estrutura arquitetura tecnológica para empresas que precisam substituir planilhas manuais, conectar operações e criar vantagem competitiva através de automação.",
+    "icp": "Empresas mid-market em crescimento acelerado que sofrem com sistemas engessados, falta de integração e baixa eficiência operacional."
+  },
+  {
+    "company_id": null,
+    "company_name": "Buick Logística",
+    "summary": "A Buick Logística é uma operação logística nacional com foco em healthcare, cargas críticas, transporte seguro, rastreabilidade, SLA e proteção logística para empresas com alta exigência operacional.",
+    "icp": "Farmacêuticas, multinacionais e empresas com cargas sensíveis que precisam de capilaridade nacional, segurança, rastreabilidade e confiabilidade logística."
+  },
+  {
+    "company_id": null,
+    "company_name": "Grupo Querino",
+    "summary": "O Grupo Querino oferece treinamentos corporativos, compliance em segurança do trabalho e capacitações normativas, ajudando empresas a reduzirem acidentes, multas trabalhistas e falhas de governança operacional.",
+    "icp": "Grandes indústrias e empresas intensivas em mão de obra que precisam de treinamentos NR, padronização operacional e conformidade em segurança do trabalho."
+  },
+  {
+    "company_id": null,
+    "company_name": "Rita Marrafon Imóveis",
+    "summary": "A Rita Marrafon Imóveis atua na intermediação de imóveis premium em Sorocaba e Votorantim, apoiando compra, venda, precificação e negociação segura de ativos imobiliários de alto padrão.",
+    "icp": "Famílias de alta renda e investidores imobiliários que buscam imóveis em condomínios, compra segura e boas oportunidades no mercado imobiliário regional."
+  },
+  {
+    "company_id": null,
+    "company_name": "Construtora BILD",
+    "summary": "A Construtora BILD atua com incorporação imobiliária de alto padrão, construção sustentável e desenvolvimento de empreendimentos premium, com foco em patrimônio, status, qualidade construtiva e investimento imobiliário.",
+    "icp": "Público de alta renda, investidores e empresas que buscam ativos imobiliários premium, segurança patrimonial e empreendimentos de alto padrão."
+  },
+  {
+    "company_id": null,
+    "company_name": "123Log",
+    "summary": "A 123Log oferece fulfillment e logística terceirizada para e-commerce, ajudando lojas online, sellers e importadores a reduzirem custo logístico, melhorarem prazos de entrega e escalarem vendas.",
+    "icp": "E-commerces D2C, sellers de marketplace e importadores que precisam terceirizar logística, ganhar eficiência operacional e melhorar entrega."
+  },
+  {
+    "company_id": null,
+    "company_name": "TELES GROUP",
+    "summary": "A TELES GROUP integra desenvolvimento de software com inteligência emocional, cognitiva e espiritual, atuando em temas como neurociência, produtividade, comunicação, cultura e resiliência para lideranças e empresas de tecnologia.",
+    "icp": "Lideranças de empresas tech e executivos em burnout que precisam melhorar produtividade, comunicação, alinhamento cultural e equilíbrio entre performance humana e técnica."
+  },
+  {
+    "company_id": null,
+    "company_name": "Duartes Gráfica",
+    "summary": "A Duartes Gráfica atua com produção gráfica, materiais de PDV e comunicação visual para comércio regional, atendendo demandas de branding, campanhas promocionais e materiais impressos com agilidade.",
+    "icp": "Lojistas, franquias e agências locais que precisam de material gráfico, comunicação visual, PDV e entregas rápidas para campanhas comerciais."
+  },
+  {
+    "company_id": null,
+    "company_name": "Associação Comercial de Sorocaba",
+    "summary": "A Associação Comercial de Sorocaba atua no fomento empresarial, associativismo, networking regional, representatividade institucional e fortalecimento do ecossistema de negócios da região.",
+    "icp": "PMEs e empresários da região de Sorocaba que buscam networking, representatividade, acesso a oportunidades, fortalecimento comercial e apoio institucional."
+  },
+  {
+    "company_id": null,
+    "company_name": "Cia Sat",
+    "summary": "A Cia Sat oferece soluções de telemetria, rastreamento inteligente e gestão de frotas, ajudando empresas a reduzirem roubo de carga, consumo excessivo e falta de controle operacional.",
+    "icp": "Transportadoras, empresas do agronegócio e operações com frota própria que precisam de rastreamento, recuperação veicular, telemetria e gestão em tempo real."
+  },
+  {
+    "company_id": null,
+    "company_name": "OBD Prime",
+    "summary": "A OBD Prime atua com estruturação de crédito corporativo, banco digital, capital de giro e soluções financeiras para empresas que enfrentam burocracia bancária, falta de crédito e fluxo de caixa travado.",
+    "icp": "Empresas middle-market com necessidade de capital, liquidez, crédito estruturado e alternativas financeiras mais ágeis."
+  },
+  {
+    "company_id": null,
+    "company_name": "Merege’s Seguros",
+    "summary": "A Merege’s Seguros atua com corretagem consultiva de seguros patrimoniais, familiares e corporativos, ajudando clientes a mitigarem riscos, entenderem apólices e protegerem patrimônio.",
+    "icp": "Empresários e famílias de patrimônio elevado que precisam de proteção patrimonial, cobertura adequada e gestão consultiva de riscos."
+  },
+  {
+    "company_id": null,
+    "company_name": "Carpec Veículos",
+    "summary": "A Carpec Veículos atua na compra, venda e financiamento de veículos seminovos, ajudando clientes a evitarem golpes, encontrarem veículos confiáveis e acessarem financiamento com mais facilidade.",
+    "icp": "Classe média trabalhadora e pequenos empresários que buscam compra segura de seminovos, mobilidade e financiamento automotivo rápido."
+  }
+]
